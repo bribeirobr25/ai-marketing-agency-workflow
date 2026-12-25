@@ -1,7 +1,7 @@
 {
   "name": "ai-marketing-agency-workflow",
   "version": "0.0.0-beta",
-  "status": "release-candidate",
+  "status": "beta",
   "kind": "supervised-method",
   "runtime": "provider-neutral",
   "roles": [
@@ -56,5 +56,5 @@
   "examples": [
     "examples/supervised-pilot.md"
   ],
-  "license": "pending-owner-choice"
+  "license": "MIT"
 }

@@ -1,6 +1,6 @@
 # AI Marketing Agency Workflow
 
-**V0 Beta · v0.0.0-beta release candidate**
+**V0 Beta · v0.0.0-beta**
 
 Build and operate your own AI-assisted marketing and creative agency with a structured, practical workflow, independent of any particular AI provider.
 
@@ -67,4 +67,4 @@ node --test reference/*.test.mjs
 
 These tests verify bounded reference logic and package consistency. They are not independent end-to-end live AI, business, legal, or platform validation. See [release notes](RELEASE-NOTES.md) for limitations and [privacy](PRIVACY.md) before contributing.
 
-**License:** pending owner selection for the release candidate. Do not assume broader redistribution or commercial-use rights from a public preview. See [contribution guidance](CONTRIBUTING.md).
+**License:** [MIT](LICENSE), covering the methodology, templates and reference code in this repository. Third-party services, assets and rights are not included. See [contribution guidance](CONTRIBUTING.md).
