@@ -1,0 +1,16 @@
+# Keep project-specific operating data outside the public methodology.
+.env
+.env.*
+!.env.example
+private/
+workspace/
+workspaces/
+records/
+data/
+evidence/
+logs/
+media/
+node_modules/
+.DS_Store
+*.local
+*.log
