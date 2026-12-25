@@ -1,0 +1,5 @@
+# Quality gate routing and decisions
+
+Use [visual source gates](visual-gates.md) for what is produced and [destination gates](destination-gates.md) for where it is used. A producer creates; a distinct reviewer evaluates actual output where required; the human owner makes exact-version material approval. A workflow coordinates these actions; a model answer is not evidence that a gate ran.
+
+Review applicable brief, audience, source/rights, current instructions, actual artifact and intended display. Every applicable canonical question gets a verdict and evidence, not an aggregate score (no 8/9 pass). A material factual, truth, safety, rights, privacy, authorization or integrity failure is non-waivable as a creative tradeoff. An independently reviewed noncritical creative convention may be accepted only by the authorized owner with rationale; N/A requires actual format/scope reason, not convenience. Missing source, reviewer, media, tool or evidence is unverified and holds only the dependency. Full-output review, rights and human approval are separate. A later material version invalidates the affected approval. 

@@ -1,0 +1,60 @@
+{
+  "name": "ai-marketing-agency-workflow",
+  "version": "0.0.0-beta",
+  "status": "release-candidate",
+  "kind": "supervised-method",
+  "runtime": "provider-neutral",
+  "roles": [
+    "Boss",
+    "Lead Intelligence & Qualification",
+    "AI Photography & Image Director",
+    "AI Film & Motion Director",
+    "Social Media Creative & Editorial Director",
+    "Social Media Operations & Community Manager",
+    "Business Development & Sales Agent",
+    "Technology & Automation Lead"
+  ],
+  "entry": [
+    "README.md",
+    "AGENTS.md",
+    "WORKFLOWS.md",
+    "AGENCY-PROFILE.md",
+    "RECORDS.md",
+    "GETTING-STARTED.md"
+  ],
+  "playbooks": [
+    "playbooks/governance.md",
+    "playbooks/commercial.md",
+    "playbooks/photography.md",
+    "playbooks/film.md",
+    "playbooks/editorial-and-operations.md",
+    "playbooks/website.md",
+    "playbooks/technology.md"
+  ],
+  "quality": [
+    "quality/README.md",
+    "quality/visual-gates.md",
+    "quality/destination-gates.md"
+  ],
+  "reference": {
+    "execution": "optional-offline-tests-only",
+    "files": [
+      "reference/README.md",
+      "reference/qualification.mjs",
+      "reference/qualification.test.mjs",
+      "reference/commercial.mjs",
+      "reference/commercial.test.mjs",
+      "reference/package.test.mjs"
+    ]
+  },
+  "authorities": {
+    "externalActions": false,
+    "spend": false,
+    "toolAccess": false,
+    "autoScheduling": false
+  },
+  "examples": [
+    "examples/supervised-pilot.md"
+  ],
+  "license": "pending-owner-choice"
+}

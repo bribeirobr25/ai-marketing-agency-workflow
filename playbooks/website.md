@@ -1,0 +1,15 @@
+# Website and digital experience
+
+[Website creative and diagnostic questions](../quality/destination-gates.md). Technology and Editorial/creative roles collaborate; a design approval is not deployment authority. Use a verified business objective, target audience, visitor job, actual content/assets/rights and allowed environment. Examine existing website and approval state before proposing change; identify routes and dependencies, preserve working functionality and authorized brand/assets. Consider differentiated concepts against actual content, clarify hierarchy, responsive behavior and access; no stock-template design just because polished. Avoid redundant effects, heavy assets, empty marketing claims and fake social proof.
+
+Scope plan and tests before implementation; define exact version and affected routes/states/languages/devices, security and privacy, no breakage of existing journeys. Use a preview/isolated environment, check actual rendered pages and true interactions rather than screenshots alone; use supported native technology, simple performant solution, accessible inputs/navigation and reduced-motion behavior. No blanket mandatory animations, stack or language set. Verify SEO/discovery only where intended, accurate metadata, performance and real links.
+
+Six review levels:
+1. Strategic/creative/content: purpose, identity, audience, actual original story and nine positive questions.
+2. Page/state review: actual desktop/mobile, text enlargement, dark/light where relevant, loading/empty/error states, locale and interactive states. Check visual hierarchy and alignment, no clipping or covering subjects.
+3. Real user journeys: all affected navigation, forms, input validation, controls, integrations, error/recovery, success and actual evidence; preserve related existing routes.
+4. Technical: accessibility (keyboard, focus, contrast and semantic labels), performance under meaningful conditions, security/privacy, consent, data and operational reliability. Distinguish automated from manual/physical-device verification and know untested scope.
+5. Trust and originality: nine diagnostic questions, substitution (could swap logo/name with no difference?), relevant competitor/common-template similarity challenge, fact/source/rights review. Similarity is not proof of copying; defend useful conventions and fix meaningful defects.
+6. Independent review, explicit regression closure and exact-version human approval, then separate deployment authorization. Verify actually deployed artifact and public journeys, not just build success. Record actual deployment/recovery target, outcomes, and omissions. If private preview/credential unavailable, do not fabricate a pass. Material changes reopen applicable checks.
+
+Track risks, defect severity, affected-version scope, exact test evidence, rollback/restore and monitoring. Scope routine maintenance to observed defects; no redesign or duplicate boilerplate just to produce work. Preserve approved baseline and release history. Deployment may have effects/cost; verify authorized exact target and rollback readiness.
