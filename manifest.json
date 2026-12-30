@@ -1,6 +1,6 @@
 {
   "name": "ai-marketing-agency-workflow",
-  "version": "0.0.0-beta",
+  "version": "0.1.0-beta",
   "status": "beta",
   "kind": "supervised-method",
   "runtime": "provider-neutral",
@@ -44,7 +44,9 @@
       "reference/qualification.test.mjs",
       "reference/commercial.mjs",
       "reference/commercial.test.mjs",
-      "reference/package.test.mjs"
+      "reference/package.test.mjs",
+      "reference/campaign-learning.mjs",
+      "reference/campaign-learning.test.mjs"
     ]
   },
   "authorities": {
