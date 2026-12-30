@@ -1,3 +1,15 @@
+# V0 Beta — v0.1.0-beta
+
+## Added
+- Configurable campaign strategy, objective/waves, native creative descriptions and explicit useful outcomes.
+- Optional compact campaign record prompts with actual resource, measurement and continuation evidence.
+- Offline pure campaign projection, synthetic tests and privacy/authority-preserving boundaries. Account-level observation is not placement attribution; cost per outcome requires complete attributable marginal cash evidence. No provider operation or automation.
+
+## Validation and release boundary
+Offline package checks and synthetic reference tests; no real-business, live connector, commercial performance or runtime validation. See [reference checks](reference/README.md) and [privacy boundary](PRIVACY.md). Existing roles, authorities, quality gates, records and license remain unchanged. Release requires exact candidate independent review, integrity/privacy check and owner approval.
+
+---
+
 # V0 Beta — v0.0.0-beta
 
 **Status:** V0 Beta. This is the first independent distribution of the AI Marketing Agency Workflow. The exact published release is identified by its version tag.
