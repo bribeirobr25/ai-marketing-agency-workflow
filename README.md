@@ -1,6 +1,6 @@
 # AI Marketing Agency Workflow
 
-**V0 Beta · v0.0.0-beta**
+**V0 Beta · v0.1.0-beta**
 
 Build and operate your own AI-assisted marketing and creative agency with a structured, practical workflow, independent of any particular AI provider.
 
@@ -15,6 +15,7 @@ This is a supervised operating method and a set of reusable playbooks, quality s
 - Review websites, digital experiences and technical integrations.
 - Coordinate specialist handoffs, independent quality review, human approval, distribution and measurement.
 - Track tasks, versions, rights, actual costs, outcomes, and recovery without inventing agent work or external actions.
+- Plan measurable campaigns, compare useful outcomes and actual resource use, and apply learning across strategy periods without automatic publishing or spending.
 
 ## Start in any compatible AI chat
 
@@ -57,7 +58,7 @@ Use [AGENTS.md](AGENTS.md), [WORKFLOWS.md](WORKFLOWS.md), [AGENCY-PROFILE.md](AG
 
 ## Beta status and validation
 
-This first beta is a portable, provider-neutral methodology with seven playbooks, 203 canonical creative and diagnostic questions across 23 gate groups, blank records, a synthetic example and optional pure reference checks for selected commercial rules. It does not include live account connections, private operating records, migration tools, production deployment, media assets, a workflow scheduler, or actual AI employees.
+This beta is a portable, provider-neutral methodology with seven playbooks, 203 canonical creative and diagnostic questions across 23 gate groups, blank records, a synthetic example and optional pure reference checks for selected commercial rules and campaign learning. It does not include live account connections, private operating records, migration tools, production deployment, media assets, a workflow scheduler, or actual AI employees.
 
 Offline checks: Node.js 20+ (no package installation or paid provider calls required).
 
