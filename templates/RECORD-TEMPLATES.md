@@ -29,3 +29,11 @@ Copy only applicable fields, use existing canonical project storage, never commi
 ## Cost and status
 - Budget scope/currency/unit, stable economic/job ID, quote/reservation, provider receipt, billed failure/refund, reconciled actual net, unknown overlap, remaining authority. Fixed subscription vs metered cost; no cost assumed from balance.
 - Domain/as-of/source revision, verified/reported/unknown/conflicting facts, owner/checkpoint, coverage manual/automation/last successful actual execution/next due/fallback; issue, correction or held decision. Status never grants permission.
+
+## Campaign learning (optional)
+- Brand/tenant, strategy period/objective/wave (optional for ad hoc/routine), campaign goal, hypothesis/audience, owner, window/timezone/cutoff, intended destination scope refs; no additional approval or calendar.
+- Primary useful outcome/decision mapping, diagnostics/guardrails; metric definition/unit/source, platform/account, organic/paid/cohort, attribution, numerator/denominator, baseline known with source/window or unknown, threshold/sample.
+- Placement intent and exact creative format/palette/tone/CTA/theme, text/ordered asset versions, existing approval/effect references; planned/uncertain/failed/reported/verified separate.
+- Canonical measurement event ID, source and coverage, known zero/missing/late/undefined, account aggregate vs exact verified placement or evidenced non-placement attribution; disjoint comparison evidence; A/B factor, assignment, uncertainty/confounders.
+- Resource refs: canonical economic event + receipt-line, human/agent time, compute, provider credits, marginal/fixed cash unit, estimate/reserved/committed/actual/unresolved/refund, failed billed attempts, shared allocation and effective coverage by currency. Unknown is not free.
+- KEEP/CHANGE/TEST/STOP; evidence, reason, uncertainty, owner/checkpoint, prior/next same-brand lesson if useful. No external effect or guaranteed result.
